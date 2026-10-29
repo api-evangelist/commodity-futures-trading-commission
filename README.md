@@ -1,4 +1,4 @@
-# Commodity Futures Trading Commission (commodity-futures-trading-commission)
+# Commodity Futures Trading Commission
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,105 +66,145 @@
 
 The Commodity Futures Trading Commission (CFTC) is the U.S. federal regulator for commodity futures and options markets. The CFTC publishes the weekly Commitments of Traders (COT) report and other public data through a Socrata Open Data API at publicreporting.cftc.gov, providing programmatic access to Legacy, Disaggregated, Traders in Financial Futures, and Supplemental Commodity Index Trader datasets, as well as swap data and large trader reports.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/commodity-futures-trading-commission/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/commodity-futures-trading-commission/refs/heads/main/apis.yml)
+**Areas:** CFTC · Commitments of Traders · Federal Government · Finance · Futures · Open Data · SODA · Trading
 
-## Tags
+## Commodity Futures Trading Commission on APIs.io
 
-- CFTC
-- Commitments of Traders
-- Federal Government
-- Financial
-- Futures
-- Open Data
-- SODA
-- Trading
+Everything profiled for Commodity Futures Trading Commission is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/commodity-futures-trading-commission/](https://apis.io/providers/commodity-futures-trading-commission/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (3)
 
-- **Created:** 2024-12-03
-- **Modified:** 2026-05-19
+- [CFTC Swap Data Repositories](https://apis.io/apis/commodity-futures-trading-commission/cftc-swap-data-repositories/) — The CFTC oversees Swap Data Repositories (SDRs) that collect and maintain swap transaction records as required by the Dodd-Frank Act. SDRs publish certain…
+- [CFTC Bank Participation and Large Trader Reports](https://apis.io/apis/commodity-futures-trading-commission/cftc-large-trader-reporting/) — The CFTC publishes monthly Bank Participation reports and other aggregate large trader reports that complement the weekly COT data. These reports are…
+- [Commodity Futures Trading Commission COT API](https://apis.io/apis/commodity-futures-trading-commission/commodity-futures-trading-commission-cot-api/) — Commitments of Traders datasets
 
-## APIs
+### Published properties
 
-### CFTC Commitments of Traders SODA API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Programmatic access to the CFTC Commitments of Traders weekly reports via the Socrata Open Data API hosted at publicreporting.cftc.gov. Datasets cover Legacy, Disaggregated, Traders in Financial Futures, and Supplemental Commodity Index Trader formats for both futures-only and combined futures-and-options positions.
+#### Agentic access (1)
 
-- **Human URL:** [https://publicreporting.cftc.gov/](https://publicreporting.cftc.gov/)
-- **Base URL:** `https://publicreporting.cftc.gov/resource`
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags
+- [Commodity Futures Trading Commission Agentic Access](https://apis.io/agentic-access/commodity-futures-trading-commission/commodity-futures-trading-commission-agentic-access/)
 
-- COT
-- Open Data
-- SODA
-- Trading
+#### JSON Schema (1)
 
-#### Properties
+The data models the API reads and writes.
 
-- [Documentation](https://publicreporting.cftc.gov/)
-- [Reference](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm)
-- [Reference](https://dev.socrata.com/foundry/publicreporting.cftc.gov)
-- [OpenAPI](openapi/cftc-cot-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/cftc-cot.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cftc-cot.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/cftc-cot-schema.json) — [JSON Schema](https://json-schema.org/specification)
+- [CFTC Commitments of Traders Row](https://apis.io/schemas/commodity-futures-trading-commission/cftc-cot/)
 
-### CFTC Swap Data Repositories
+#### JSON-LD (1)
 
-The CFTC oversees Swap Data Repositories (SDRs) that collect and maintain swap transaction records as required by the Dodd-Frank Act. SDRs publish certain real-time public data and the CFTC publishes aggregate weekly swap reports.
+Linked-data contexts for the provider's vocabulary.
 
-- **Human URL:** [https://www.cftc.gov/MarketReports/SwapsReports/index.htm](https://www.cftc.gov/MarketReports/SwapsReports/index.htm)
-- **Base URL:** `https://www.cftc.gov`
+- [Cftc Cot Context](https://apis.io/jsonld/commodity-futures-trading-commission/cftc-cot-context/)
 
-#### Tags
+#### Vocabulary (1)
 
-- Dodd-Frank
-- Swaps
-- SDR
-- Reporting
+The provider's domain terms, defined.
 
-#### Properties
+- [CFTC Commitments of Traders Vocabulary](https://apis.io/vocabularies/commodity-futures-trading-commission/cftc-cot-vocabulary/)
 
-- [Documentation](https://www.cftc.gov/MarketReports/SwapsReports/index.htm)
-- [Reference](https://www.cftc.gov/IndustryOversight/DataRepositories/index.htm)
-- [Postman Collection](collections/cftc-cot.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cftc-cot.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (6)
 
-### CFTC Bank Participation and Large Trader Reports
+Postman and Open Collection request collections.
 
-The CFTC publishes monthly Bank Participation reports and other aggregate large trader reports that complement the weekly COT data. These reports are released as PDFs and HTML tables on cftc.gov.
+- [CFTC Commitments of Traders (COT) SODA API](https://apis.io/collections/commodity-futures-trading-commission/open-cftc-cot/)
+- [CFTC Commitments of Traders () SODA COT API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-cot-api/)
+- [CFTC Commitments of Traders () SODA COT Disaggregated API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-disaggregated-api/)
+- [CFTC Commitments of Traders () SODA COT Legacy API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-legacy-api/)
+- [CFTC Commitments of Traders () SODA COT Supplemental API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-supplemental-api/)
+- [CFTC Commitments of Traders () SODA COT TFF API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-tff-api/)
 
-- **Human URL:** [https://www.cftc.gov/MarketReports/BankParticipationReports/index.htm](https://www.cftc.gov/MarketReports/BankParticipationReports/index.htm)
-- **Base URL:** `https://www.cftc.gov`
+#### Governance rules (2)
 
-#### Tags
+Spectral rulesets for the provider's contracts.
 
-- Bank Participation
-- Large Trader
-- Reporting
+- [Commodity Futures Trading Commission — cftc cot rules](https://apis.io/rules/commodity-futures-trading-commission/cftc-cot-rules/)
+- [Commodity Futures Trading Commission — jsonschema rules](https://apis.io/rules/commodity-futures-trading-commission/commodity-futures-trading-commission-jsonschema-spectral-rules/)
 
-#### Properties
+#### Security (1)
 
-- [Documentation](https://www.cftc.gov/MarketReports/BankParticipationReports/index.htm)
-- [Reference](https://www.cftc.gov/MarketReports/index.htm)
-- [Postman Collection](collections/cftc-cot.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/cftc-cot.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-## Common Properties
+- [Commodity Futures Trading Commission Domain Security](https://apis.io/security/commodity-futures-trading-commission/commodity-futures-trading-commission-domain-security/)
 
-- [LinkedIn](https://www.linkedin.com/company/commodity-futures-trading-commission)
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Commodity Futures Trading Commission Plans Pricing](https://apis.io/plans/commodity-futures-trading-commission/commodity-futures-trading-commission-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Commodity Futures Trading Commission Rate Limits](https://apis.io/rate-limits/commodity-futures-trading-commission/commodity-futures-trading-commission-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Commodity Futures Trading Commission Finops](https://apis.io/finops/commodity-futures-trading-commission/commodity-futures-trading-commission-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.cftc.gov/)
-- [JSON-LD](json-ld/cftc-cot-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [JSON Schema](json-schema/cftc-cot-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Vocabulary](vocabulary/cftc-cot-vocabulary.yml)
-- [Spectral Rules](rules/cftc-cot-rules.yml)
-- [Capability](capabilities/query-commitments-of-traders.yml)
 - [Documentation](https://publicreporting.cftc.gov/)
-- [Reference](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm)
-- [Privacy Policy](https://www.cftc.gov/About/AbouttheCFTC/Privacy.html)
+- [Privacy policy](https://www.cftc.gov/About/AbouttheCFTC/Privacy.html)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 27.2** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 50.5 |
+| Contract governance | 27.3 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 7.9 |
+
+**Agent readiness 17.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.8** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/commodity-futures-trading-commission/](https://apis.io/providers/commodity-futures-trading-commission/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Commodity Futures Trading Commission: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/commodity-futures-trading-commission/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
