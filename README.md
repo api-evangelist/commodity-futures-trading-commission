@@ -94,11 +94,12 @@ The data models the API reads and writes.
 
 - [CFTC Commitments of Traders Row](https://apis.io/schemas/commodity-futures-trading-commission/cftc-cot/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Cftc Cot Context](https://apis.io/jsonld/commodity-futures-trading-commission/cftc-cot-context/)
+- [Commodity Futures Trading Commission Context](https://apis.io/jsonld/commodity-futures-trading-commission/commodity-futures-trading-commission-context/)
 
 #### Vocabulary (1)
 
@@ -117,12 +118,13 @@ Postman and Open Collection request collections.
 - [CFTC Commitments of Traders () SODA COT Supplemental API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-supplemental-api/)
 - [CFTC Commitments of Traders () SODA COT TFF API](https://apis.io/collections/commodity-futures-trading-commission/open-commodity-futures-trading-commission-tff-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Commodity Futures Trading Commission — cftc cot rules](https://apis.io/rules/commodity-futures-trading-commission/cftc-cot-rules/)
 - [Commodity Futures Trading Commission — jsonschema rules](https://apis.io/rules/commodity-futures-trading-commission/commodity-futures-trading-commission-jsonschema-spectral-rules/)
+- [Commodity Futures Trading Commission API Rules](https://apis.io/rules/commodity-futures-trading-commission/commodity-futures-trading-commission-rules/)
 
 #### Security (1)
 
@@ -154,22 +156,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cftc.gov/)
 - [Documentation](https://publicreporting.cftc.gov/)
-- [Privacy policy](https://www.cftc.gov/About/AbouttheCFTC/Privacy.html)
+- [Blog](https://www.cftc.gov/exit/index.htm?https://tradingpithistory.com/blog/)
+- [Privacy policy](https://www.cftc.gov/Privacy)
 
 ## API Evangelist rating
 
-**Kin Score 27.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 50.5 |
+| Contract quality | 55.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 16.7 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 19.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,15 +188,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Government & Public Sector
+**Regulatory alignment 4.9** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/commodity-futures-trading-commission/](https://apis.io/providers/commodity-futures-trading-commission/).
 
